@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v2026.12.0] - 2026-12-24
+### :construction_worker: Build System
+- [`82d34d2`](https://github.com/visibilityspots/dockerfile-coinmarketcap-exporter/commit/82d34d271e2d4eb46d262b45260ed8416f1d98bd) - **dependabot**: add pip updates *(PR [#1](https://github.com/visibilityspots/dockerfile-coinmarketcap-exporter/pull/1) by [@visibilityspots](https://github.com/visibilityspots))*
+- [`6478cdb`](https://github.com/visibilityspots/dockerfile-coinmarketcap-exporter/commit/6478cdb38e5229cbdbe4be0be7680aa6af7a85cd) - test pull requests *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+- [`ab69144`](https://github.com/visibilityspots/dockerfile-coinmarketcap-exporter/commit/ab69144dd81433a8a1b1e247d56fa20a2e5f7d3e) - **deps**: bump python to 3.13.18-alpine3.25 *(commit by [@visibilityspots](https://github.com/visibilityspots))*
+
+
 ## [v2026.10.0] - 2026-10-08
 ### :bug: Bug Fixes
 - [`5cf93d7`](https://github.com/visibilityspots/dockerfile-coinmarketcap-exporter/commit/5cf93d747ea3d202a196791dd9df92a983673da3) - **security**: python 3.13.16 on alpine 3.24, drop pip from the image *(commit by [@visibilityspots](https://github.com/visibilityspots))*
@@ -36,3 +43,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [v2024.12.0]: https://github.com/visibilityspots/dockerfile-coinmarketcap-exporter/compare/v2024.11.0...v2024.12.0
 [v2025.9.0]: https://github.com/visibilityspots/dockerfile-coinmarketcap-exporter/compare/v2024.12.0...v2025.9.0
 [v2026.10.0]: https://github.com/visibilityspots/dockerfile-coinmarketcap-exporter/compare/v2025.9.0...v2026.10.0
+[v2026.12.0]: https://github.com/visibilityspots/dockerfile-coinmarketcap-exporter/compare/v2026.10.0...v2026.12.0
