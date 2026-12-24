@@ -1,4 +1,4 @@
-FROM python:3.13.16-alpine3.24
+FROM python:3.13.18-alpine3.25
 WORKDIR /opt/coinmarketcap-exporter
 COPY ./requirements.txt .
 # apk upgrade: the python image lags behind the alpine package repo.
